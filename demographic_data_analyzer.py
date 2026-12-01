@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-df = pd.read_csv('/Users/move/Python/freecodecamp/adult.data.csv')
+df = pd.read_csv('adult.data.csv')
 
 
 def race_count(df):
