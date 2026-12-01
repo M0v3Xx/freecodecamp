@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-df = pd.read_csv('/Users/move/Python/freecodecamp/medical_examination.csv')
+df = pd.read_csv('medical_examination.csv')
 
 columns = ['age', 'height', 'weight', 'sex', 'ap_hi', 'ap_lo', 'cholesterol', 'gluc', 'smoke', 'alco', 'active', 'cardio']
 
