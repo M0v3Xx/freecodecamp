@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-df = pd.read_csv('/Users/move/Python/freecodecamp/fcc-forum-pageviews.csv', index_col='date')
+df = pd.read_csv('fcc-forum-pageviews.csv', index_col='date')
 
 
 clean_df = df[(df['value'] >= df['value'].quantile(0.025)) &
