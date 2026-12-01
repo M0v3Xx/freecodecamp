@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from scipy.stats import linregress
 
-df = pd.read_csv('/Users/move/Python/freecodecamp/epa-sea-level.csv')
+df = pd.read_csv('epa-sea-level.csv')
 
 
 fig, ax = plt.subplots(figsize=(10, 6))
